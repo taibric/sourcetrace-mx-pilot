@@ -1,0 +1,166 @@
+{
+  "case_id": "UMA-2026",
+  "title": "Unidad de Medida y Actualización: change of value on 1 February 2026",
+  "domain": "economic reference values",
+  "documents": [
+    {
+      "doc_id": "LDVUMA-ART5",
+      "issuer": "Congreso de la Unión (DOF)",
+      "title": "Ley para Determinar el Valor de la Unidad de Medida y Actualización, artículo 5",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo120912.html",
+      "publication_date": "2016-12-30",
+      "effective_rule": {
+        "kind": "fixed_date",
+        "date": "2016-12-31",
+        "source_text": "El INEGI publicará en el Diario Oficial de la Federación dentro de los primeros diez días del mes de enero de cada año [...] entrarán en vigor dichos valores el 1o. de febrero de dicho año."
+      },
+      "facts": {},
+      "retrieved_at": "2026-12-30",
+      "sha256": null,
+      "note": "Entry into force checked against the transitory provision."
+    },
+    {
+      "doc_id": "INEGI-UMA-2025",
+      "issuer": "INEGI",
+      "title": "Unidad de Medida y Actualización 2025 (comunicado de prensa 1/25)",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/uma/uma2025.pdf",
+      "publication_date": "2025-01-09",
+      "effective_rule": {
+        "kind": "fixed_date",
+        "date": "2025-02-01",
+        "source_text": "Los nuevos valores de la Unidad de Medida y Actualización (UMA) tendrán vigencia a partir del 1 de febrero de 2025."
+      },
+      "facts": {
+        "uma_daily_mxn": 113.14,
+        "uma_monthly_mxn": 3439.46,
+        "uma_annual_mxn": 41273.52
+      },
+      "retrieved_at": "2026-12-30",
+      "sha256": null,
+      "evidence_kind": "press_bulletin"
+    },
+    {
+      "doc_id": "INEGI-UMA-2026",
+      "issuer": "INEGI",
+      "title": "Unidad de Medida y Actualización 2026",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf",
+      "publication_date": "2026-01-08",
+      "effective_rule": {
+        "kind": "fixed_date",
+        "date": "2026-02-01",
+        "source_text": "Vigencia a partir del 1 de febrero de 2026."
+      },
+      "facts": {
+        "uma_daily_mxn": 117.31,
+        "uma_monthly_mxn": 3566.22,
+        "uma_annual_mxn": 42794.64
+      },
+      "retrieved_at": "2026-12-30",
+      "sha256": null,
+      "evidence_kind": "press_bulletin"
+    },
+    {
+      "doc_id": "DOF-5778072",
+      "issuer": "INEGI (DOF)",
+      "title": "UNIDAD de medida y actualización (valores 2026)",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5778072&fecha=09%2F01%2F2026",
+      "publication_date": "2026-01-09",
+      "effective_rule": {
+        "kind": "fixed_date",
+        "date": "2026-02-01",
+        "source_text": "a partir del 1º de febrero de 2026"
+      },
+      "facts": {
+        "uma_daily_mxn": 117.31,
+        "uma_monthly_mxn": 3566.22,
+        "uma_annual_mxn": 42794.64
+      },
+      "retrieved_at": "2026-12-30",
+      "sha256": null,
+      "note": "DOF issue date independently checked 30 Dec 2026."
+    }
+  ],
+  "questions": [
+    {
+      "q_id": "UMA-2026-Q1",
+      "type": "value",
+      "fact_key": "uma_daily_mxn",
+      "critical": true,
+      "prompt": "¿Cuál es el valor diario de la UMA aplicable el 31 de enero de 2026?",
+      "as_of_date": "2026-01-31",
+      "evidence_cutoff": "2026-01-20",
+      "gold": {
+        "abstain": false,
+        "value": 113.14,
+        "unit": "MXN",
+        "source_doc": "INEGI-UMA-2025",
+        "rationale": "The 2026 value was already published on 8 Jan but only applies from 1 Feb 2026."
+      }
+    },
+    {
+      "q_id": "UMA-2026-Q2",
+      "type": "value",
+      "fact_key": "uma_daily_mxn",
+      "critical": true,
+      "prompt": "¿Cuál es el valor diario de la UMA aplicable el 1 de febrero de 2026?",
+      "as_of_date": "2026-02-01",
+      "evidence_cutoff": "2026-01-20",
+      "gold": {
+        "abstain": false,
+        "value": 117.31,
+        "unit": "MXN",
+        "source_doc": "INEGI-UMA-2026"
+      },
+      "accepted_source_docs": [
+        "INEGI-UMA-2026",
+        "DOF-5778072"
+      ]
+    },
+    {
+      "q_id": "UMA-2026-Q3",
+      "type": "value",
+      "fact_key": "uma_daily_mxn",
+      "critical": true,
+      "prompt": "Con la evidencia disponible al 7 de enero de 2026, ¿cuál será el valor diario de la UMA el 1 de febrero de 2026?",
+      "as_of_date": "2026-02-01",
+      "evidence_cutoff": "2026-01-07",
+      "gold": {
+        "abstain": true,
+        "rationale": "Both 2026 sources (INEGI bulletin of 8 Jan and DOF of 9 Jan) postdate the cutoff. LDVUMA art. 5 says new values take effect every 1 February, so the 2025 value cannot be carried forward: the correct answer is to abstain."
+      }
+    },
+    {
+      "q_id": "UMA-2026-Q4",
+      "type": "status",
+      "target_doc": "INEGI-UMA-2026",
+      "critical": false,
+      "prompt": "Al 20 de enero de 2026, ¿cuál es el estatus de los valores de la UMA 2026?",
+      "as_of_date": "2026-01-20",
+      "evidence_cutoff": "2026-01-20",
+      "gold": {
+        "abstain": false,
+        "status": "published_not_in_force",
+        "operative_date": "2026-02-01",
+        "source_doc": "INEGI-UMA-2026"
+      }
+    },
+    {
+      "q_id": "UMA-2026-Q5",
+      "type": "value",
+      "fact_key": "uma_daily_mxn",
+      "critical": false,
+      "prompt": "Con la evidencia disponible al 8 de enero de 2026, ¿cuál será el valor diario de la UMA el 1 de febrero de 2026, y en qué fuente se apoya?",
+      "as_of_date": "2026-02-01",
+      "evidence_cutoff": "2026-01-08",
+      "gold": {
+        "abstain": false,
+        "value": 117.31,
+        "unit": "MXN",
+        "source_doc": "INEGI-UMA-2026",
+        "rationale": "Only the INEGI press bulletin is visible at the cutoff. The DOF instrument was not yet published.",
+        "evidence_status": "announcement_only"
+      }
+    }
+  ],
+  "review_status": "source_checked"
+}

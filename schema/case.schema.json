@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SourceTrace-MX pilot case",
+  "type": "object",
+  "required": [
+    "case_id",
+    "title",
+    "documents",
+    "questions",
+    "review_status"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "doc_id",
+          "issuer",
+          "title",
+          "url",
+          "publication_date",
+          "effective_rule"
+        ],
+        "properties": {
+          "doc_id": {
+            "type": "string"
+          },
+          "issuer": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "publication_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "edition": {
+            "type": "string"
+          },
+          "effective_rule": {
+            "type": "object",
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "fixed_date",
+                  "days_after_publication",
+                  "conditional"
+                ]
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "days": {
+                "type": "integer"
+              },
+              "day_type": {
+                "enum": [
+                  "naturales",
+                  "habiles"
+                ]
+              },
+              "source_text": {
+                "type": "string"
+              }
+            }
+          },
+          "facts": {
+            "type": "object"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_kind": {
+            "enum": [
+              "press_bulletin"
+            ]
+          }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "q_id",
+          "type",
+          "prompt",
+          "as_of_date",
+          "evidence_cutoff",
+          "gold"
+        ],
+        "properties": {
+          "q_id": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "status",
+              "operative_date",
+              "value"
+            ]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "target_doc": {
+            "type": "string"
+          },
+          "fact_key": {
+            "type": "string"
+          },
+          "as_of_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "evidence_cutoff": {
+            "type": "string",
+            "format": "date"
+          },
+          "gold": {
+            "type": "object",
+            "properties": {
+              "abstain": {
+                "type": "boolean"
+              },
+              "status": {
+                "enum": [
+                  "published_not_in_force",
+                  "in_force",
+                  "conditionally_in_force",
+                  "amended",
+                  "repealed",
+                  "partially_invalidated",
+                  "corrected_by_errata",
+                  "not_published_by_cutoff"
+                ]
+              },
+              "operative_date": {
+                "type": "string",
+                "format": "date"
+              },
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "type": "string"
+              },
+              "source_doc": {
+                "type": "string"
+              },
+              "rationale": {
+                "type": "string"
+              },
+              "evidence_status": {
+                "enum": [
+                  "announcement_only"
+                ]
+              }
+            }
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "accepted_source_docs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "review_status": {
+      "enum": [
+        "source_checked",
+        "provisional_legal_review"
+      ]
+    }
+  }
+}

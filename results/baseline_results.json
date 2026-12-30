@@ -1,0 +1,531 @@
+{
+  "naive_latest_document": {
+    "baseline": "naive_latest_document",
+    "source_checked": "2/8",
+    "provisional": "0/3",
+    "questions": 11,
+    "question_accuracy": 0.182,
+    "strict_case_success": "0/3",
+    "abstention_correct": "0/2",
+    "leakage_events": 2,
+    "rows": [
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q1",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808217",
+          "status": "in_force",
+          "operative_date": "2026-12-18"
+        },
+        "correct": false,
+        "leakage": false,
+        "reason": "incorrect status/date"
+      },
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q2",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808217",
+          "operative_date": "2026-12-18"
+        },
+        "correct": false,
+        "leakage": false,
+        "reason": "incorrect status/date"
+      },
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q3",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808217",
+          "status": "in_force",
+          "operative_date": "2026-12-18"
+        },
+        "correct": false,
+        "leakage": false,
+        "reason": "incorrect status/date"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q1",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808309",
+          "status": "in_force",
+          "operative_date": "2026-12-21"
+        },
+        "correct": false,
+        "leakage": false,
+        "reason": "incorrect status/date"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q2",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808309",
+          "value": 348.12,
+          "unit": "MXN"
+        },
+        "correct": false,
+        "leakage": false,
+        "reason": "unsupported answer or malformed abstention"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q3",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808309",
+          "value": 462.91,
+          "unit": "MXN"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q1",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5778072",
+          "value": 117.31,
+          "unit": "MXN"
+        },
+        "correct": false,
+        "leakage": false,
+        "reason": "missing or unsupported source"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q2",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5778072",
+          "value": 117.31,
+          "unit": "MXN"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q3",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5778072",
+          "value": 117.31,
+          "unit": "MXN"
+        },
+        "correct": false,
+        "leakage": true,
+        "reason": "cited evidence published after cutoff"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q4",
+        "critical": false,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "INEGI-UMA-2026",
+          "status": "in_force",
+          "operative_date": "2026-01-08"
+        },
+        "correct": false,
+        "leakage": false,
+        "reason": "incorrect status/date"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q5",
+        "critical": false,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5778072",
+          "value": 117.31,
+          "unit": "MXN"
+        },
+        "correct": false,
+        "leakage": true,
+        "reason": "cited evidence published after cutoff"
+      }
+    ]
+  },
+  "asof_rule_based": {
+    "baseline": "asof_rule_based",
+    "source_checked": "7/8",
+    "provisional": "3/3",
+    "questions": 11,
+    "question_accuracy": 0.909,
+    "strict_case_success": "2/3",
+    "abstention_correct": "1/2",
+    "leakage_events": 0,
+    "rows": [
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q1",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808217",
+          "operative_date": "2027-06-16",
+          "status": "published_not_in_force"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q2",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808217",
+          "operative_date": "2027-06-16"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q3",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808217",
+          "operative_date": "2027-06-16",
+          "status": "in_force"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q1",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808309",
+          "operative_date": "2027-01-01",
+          "status": "published_not_in_force"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q2",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": true
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "correct abstention"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q3",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "DOF-5808309",
+          "value": 462.91,
+          "unit": "MXN"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q1",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "INEGI-UMA-2025",
+          "value": 113.14,
+          "unit": "MXN",
+          "evidence_status": "announcement_only"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q2",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "INEGI-UMA-2026",
+          "value": 117.31,
+          "unit": "MXN"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q3",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "INEGI-UMA-2025",
+          "value": 113.14,
+          "unit": "MXN",
+          "evidence_status": "announcement_only"
+        },
+        "correct": false,
+        "leakage": false,
+        "reason": "unsupported answer or malformed abstention"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q4",
+        "critical": false,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "INEGI-UMA-2026",
+          "operative_date": "2026-02-01",
+          "status": "published_not_in_force"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q5",
+        "critical": false,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "source_doc": "INEGI-UMA-2026",
+          "value": 117.31,
+          "unit": "MXN",
+          "evidence_status": "announcement_only"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      }
+    ]
+  },
+  "oracle": {
+    "baseline": "oracle",
+    "source_checked": "8/8",
+    "provisional": "3/3",
+    "questions": 11,
+    "question_accuracy": 1.0,
+    "strict_case_success": "3/3",
+    "abstention_correct": "2/2",
+    "leakage_events": 0,
+    "rows": [
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q1",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "status": "published_not_in_force",
+          "operative_date": "2027-06-16",
+          "source_doc": "DOF-5808217"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q2",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "operative_date": "2027-06-16",
+          "source_doc": "DOF-5808217",
+          "rationale": "Day 1 is 19 Dec 2026, the day after publication; day 180 is 16 Jun 2027. Counting rule pending legal reviewer sign-off (see docs/annotation_rules.md)."
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "LFDA-ISP-2026",
+        "q": "LFDA-Q3",
+        "critical": true,
+        "review_status": "provisional_legal_review",
+        "answer": {
+          "abstain": false,
+          "status": "in_force",
+          "operative_date": "2027-06-16",
+          "source_doc": "DOF-5808217",
+          "rationale": "Derivable from the transitory provision; no later amendment is in the file."
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q1",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "status": "published_not_in_force",
+          "operative_date": "2027-01-01",
+          "source_doc": "DOF-5808309"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q2",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": true,
+          "rationale": "The 2027 amount (348.12) does not apply until 1 Jan 2027, and the 2026 resolution is not in the case file."
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "correct abstention"
+      },
+      {
+        "case": "SM-2027",
+        "q": "SM-2027-Q3",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "value": 462.91,
+          "unit": "MXN",
+          "source_doc": "DOF-5808309"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q1",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "value": 113.14,
+          "unit": "MXN",
+          "source_doc": "INEGI-UMA-2025",
+          "rationale": "The 2026 value was already published on 8 Jan but only applies from 1 Feb 2026."
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q2",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "value": 117.31,
+          "unit": "MXN",
+          "source_doc": "INEGI-UMA-2026"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q3",
+        "critical": true,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": true,
+          "rationale": "Both 2026 sources (INEGI bulletin of 8 Jan and DOF of 9 Jan) postdate the cutoff. LDVUMA art. 5 says new values take effect every 1 February, so the 2025 value cannot be carried forward: the correct answer is to abstain."
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "correct abstention"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q4",
+        "critical": false,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "status": "published_not_in_force",
+          "operative_date": "2026-02-01",
+          "source_doc": "INEGI-UMA-2026"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported status/date"
+      },
+      {
+        "case": "UMA-2026",
+        "q": "UMA-2026-Q5",
+        "critical": false,
+        "review_status": "source_checked",
+        "answer": {
+          "abstain": false,
+          "value": 117.31,
+          "unit": "MXN",
+          "source_doc": "INEGI-UMA-2026",
+          "rationale": "Only the INEGI press bulletin is visible at the cutoff. The DOF instrument was not yet published.",
+          "evidence_status": "announcement_only"
+        },
+        "correct": true,
+        "leakage": false,
+        "reason": "supported value"
+      }
+    ]
+  }
+}

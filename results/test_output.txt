@@ -1,0 +1,20 @@
+test_180_natural_days (test_stmx.TestTemporalModel.test_180_natural_days) ... ok
+test_business_days_not_silently_accepted (test_stmx.TestTemporalModel.test_business_days_not_silently_accepted) ... ok
+test_abstention_with_value_fails (test_stmx.TestValidators.test_abstention_with_value_fails) ... ok
+test_alternative_supported_source (test_stmx.TestValidators.test_alternative_supported_source) ... ok
+test_announcement_flag_required (test_stmx.TestValidators.test_announcement_flag_required) ... ok
+test_answer_instead_of_abstention_fails (test_stmx.TestValidators.test_answer_instead_of_abstention_fails) ... ok
+test_corrupted_value_fails (test_stmx.TestValidators.test_corrupted_value_fails) ... ok
+test_future_evidence_is_flagged (test_stmx.TestValidators.test_future_evidence_is_flagged) ... ok
+test_future_source_cannot_pass_abstention (test_stmx.TestValidators.test_future_source_cannot_pass_abstention) ... ok
+test_gold_labels_are_self_consistent (test_stmx.TestValidators.test_gold_labels_are_self_consistent) ... ok
+test_missing_unknown_wrong_source_fails (test_stmx.TestValidators.test_missing_unknown_wrong_source_fails) ... ok
+test_oracle_is_perfect (test_stmx.TestValidators.test_oracle_is_perfect) ... ok
+test_provisional_separated (test_stmx.TestValidators.test_provisional_separated) ... ok
+test_right_status_wrong_date_fails (test_stmx.TestValidators.test_right_status_wrong_date_fails) ... ok
+test_wrong_unit_or_boolean_value_fails (test_stmx.TestValidators.test_wrong_unit_or_boolean_value_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.004s
+
+OK

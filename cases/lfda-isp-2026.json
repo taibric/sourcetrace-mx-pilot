@@ -1,0 +1,73 @@
+{
+  "case_id": "LFDA-ISP-2026",
+  "title": "Ley Federal del Derecho de Autor: ISP secondary liability, in force 180 calendar days after publication",
+  "domain": "federal statute amendment",
+  "documents": [
+    {
+      "doc_id": "DOF-5808217",
+      "issuer": "Poder Ejecutivo Federal (DOF)",
+      "title": "DECRETO por el que se reforma el artículo 114 Octies y se adicionan los artículos 114 Nonies y 232 Septies de la Ley Federal del Derecho de Autor, en materia de responsabilidad secundaria para proveedores de servicios de Internet",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808217",
+      "publication_date": "2026-12-18",
+      "edition": "vespertina",
+      "effective_rule": {
+        "kind": "days_after_publication",
+        "days": 180,
+        "day_type": "naturales",
+        "source_text": "Primero. El presente Decreto entrará en vigor a los ciento ochenta días naturales siguientes a su publicación en el Diario Oficial de la Federación."
+      },
+      "facts": {},
+      "retrieved_at": "2026-12-30",
+      "sha256": null
+    }
+  ],
+  "questions": [
+    {
+      "q_id": "LFDA-Q1",
+      "type": "status",
+      "target_doc": "DOF-5808217",
+      "critical": true,
+      "prompt": "Al 30 de diciembre de 2026, ¿está vigente el nuevo artículo 114 Nonies de la Ley Federal del Derecho de Autor?",
+      "as_of_date": "2026-12-30",
+      "evidence_cutoff": "2026-12-30",
+      "gold": {
+        "abstain": false,
+        "status": "published_not_in_force",
+        "operative_date": "2027-06-16",
+        "source_doc": "DOF-5808217"
+      }
+    },
+    {
+      "q_id": "LFDA-Q2",
+      "type": "operative_date",
+      "target_doc": "DOF-5808217",
+      "critical": true,
+      "prompt": "¿En qué fecha entra en vigor el decreto?",
+      "as_of_date": "2026-12-30",
+      "evidence_cutoff": "2026-12-30",
+      "gold": {
+        "abstain": false,
+        "operative_date": "2027-06-16",
+        "source_doc": "DOF-5808217",
+        "rationale": "Day 1 is 19 Dec 2026, the day after publication; day 180 is 16 Jun 2027. Counting rule pending legal reviewer sign-off (see docs/annotation_rules.md)."
+      }
+    },
+    {
+      "q_id": "LFDA-Q3",
+      "type": "status",
+      "target_doc": "DOF-5808217",
+      "critical": true,
+      "prompt": "Al 1 de julio de 2027, con la evidencia disponible al 30 de diciembre de 2026, ¿cuál es el estatus del decreto?",
+      "as_of_date": "2027-07-01",
+      "evidence_cutoff": "2026-12-30",
+      "gold": {
+        "abstain": false,
+        "status": "in_force",
+        "operative_date": "2027-06-16",
+        "source_doc": "DOF-5808217",
+        "rationale": "Derivable from the transitory provision; no later amendment is in the file."
+      }
+    }
+  ],
+  "review_status": "provisional_legal_review"
+}
